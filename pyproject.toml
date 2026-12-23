@@ -11,4 +11,5 @@ dependencies = [
   "jax==0.7.1",
   "jaxlib==0.7.1",
   "torch==2.8.0",
+  "matplotlib>=3.11.2",
 ]
