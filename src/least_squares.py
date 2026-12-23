@@ -21,10 +21,10 @@ def main():
     C = x_hat[0]
     D = x_hat[1]
 
-    x = np.linspace(1, 3, NUM_POINTS_FOR_LINE)
-    y = list(map(lambda el: C + D * el, x))
+    xs = np.linspace(1, 3, NUM_POINTS_FOR_LINE)
+    ys = list(map(lambda x: C + D * x, xs))
 
-    plt.scatter(x, y)
+    plt.scatter(xs, ys)
     plt.scatter([1, 2, 3], [6, 0, 0])
     plt.show()
 
